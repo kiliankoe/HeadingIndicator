@@ -17,5 +17,8 @@ let package = Package(
         .target(
             name: "HeadingIndicator",
             dependencies: []),
+        .testTarget(
+            name: "HeadingIndicatorTests",
+            dependencies: ["HeadingIndicator"]),
     ]
 )
